@@ -11,11 +11,17 @@ There are several scenarios here:
 
 These recommendations are based on the assumption that the CPU has high single-core performance. For Folia and its forks, such as Luminol and LevelBukkit, you need to have at least 16 high-performance physical cores to maximize all its performance. When it is lower than 8, you should not use Folia, and you should upgrade your CPU.
 
-You should not run any Minecraft server on hardware with weak single-core performance, although you may be using Folia or ShreddedPaper, as this will cause persistent tick lag. Even ShreddedPaper cannot guarantee to maintain a nice TPS under such a CPU.
-
 ShreddedPaper is suitable for scenes with dense player density, and Folia can't do anything about it. However, ShreddedPaper's tps reduction is global, so you need to decide carefully.
 
+<h2 align=center>About CPU</h2>
+You should not run any Minecraft server on hardware with weak single-core performance, although you may be using Folia or ShreddedPaper, as this will cause persistent tick lag. Even ShreddedPaper cannot guarantee to maintain a nice TPS under such a CPU.
+
 If the number of players is small (< 30), you can use an Intel Core processor. If the number of players exceeds this, it is recommended to use an AMD high-frequency CPU with more than 6 physical cores (6-core CPU is not recommended). This is assuming that you are using a multi-threaded server such as Folia and ShreddedPaper. If you are not using such a server, you can directly pursue a higher single-core frequency, because other Minecraft servers basically cannot make good use of 4 or more physical cores.
+
+Recommended CPU hardware specifications:
+- 4.0Ghz (No performance-intensive content? You can lower the frequency appropriately, but don't go below 3.4Ghz)
+- 6 Core+ (Not using a multithreaded server like Folia or ShreddedPaper? Then you can reduce the number of CPU cores appropriately)
+- Supports SIMD (Avx instruction set is only available on Vine and LevelBukkit and some other servers, so this is optional)
 
 <h2 align=center>Plugin Compatibility</h2>
 First of all, Vanilla has nothing. I strongly do not recommend you to use those mods or servers that mix Fabric/Forge and Bukkit, or mods that claim to be able to share the Fabric ecosystem on Forge (or vice versa). They may have serious consequences.
