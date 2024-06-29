@@ -21,12 +21,6 @@ In Bukkit, most plugins are backwards compatible, meaning that you generally don
 Most Bukkit server plugins are compatible with each other, except for:
 
 - Plugins developed based on the Paper API. These are incompatible with Spigot servers.
-- A plugin that uses a proprietary API provided by a server.
+- A plugin that uses a proprietary API provided by a serve.
 - Plugins that do not provide compatibility for Folia. Most of them cannot run directly on Folia.
 - ShreddedPaper has Folia plugin compatibility, but if a plugin does not support Folia or ShreddedPaper, it is likely to not work properly.
-
-<h2 align=center>Test data</h2>
-
-A test data of ShreddedPaper, the picture comes from [ShreddedPaper Discord server](https://discord.com/channels/937309618743427113/1223294552199401543/1255310717096165508), if you need our test, you can check it in README
-
-![](https://cdn.discordapp.com/attachments/1223294552199401543/1255310716924334152/image.png?ex=66809f35&is=667f4db5&hm=7f6983cf99752f788b5a9cefb42ef779f5fc4442c30e5136f7cf7e3b4452c61f&)
