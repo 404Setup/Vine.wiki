@@ -23,6 +23,9 @@ Recommended CPU hardware specifications:
 - 6 Core+ (Not using a multithreaded server like Folia or ShreddedPaper? Then you can reduce the number of CPU cores appropriately)
 - Supports SIMD (Avx instruction set is only available on Vine, LevelBukkit, Pufferfish and some other servers, so this is optional)
 
+<h2 align=center>About the choice of operating system</h2>
+<b>Warning: You should not blindly pursue an operating system you are not familiar with without knowing it completely, as it may cause you a lot of trouble, and you must always be prepared to search for answers in search engines and communities.</b>
+
 <h2 align=center>Plugin Compatibility</h2>
 First of all, Vanilla has nothing. I strongly do not recommend you to use those mods or servers that mix Fabric/Forge and Bukkit, or mods that claim to be able to share the Fabric ecosystem on Forge (or vice versa). They may have serious consequences.
 
