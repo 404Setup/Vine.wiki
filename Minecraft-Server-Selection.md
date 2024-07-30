@@ -4,7 +4,7 @@ _You should know what you need, rather than blindly choosing the Minecraft Serve
 
 There are several scenarios here:
 - Small number of players. Vanilla support required => Fabric or Vanilla, maybe Leaf or Leaves
-- Small number of players. No Vanilla support required => Paper, Purpur, Pufferfish
+- Small number of players. No Vanilla support required => Paper, Purpur, Pufferfish/Pufferfish+
 - There are many players and they are scattered. No Vanilla support required => Folia
 - There are many players and they are scattered. Vanilla support required => Luminol or LevelBukkit (what?)
 - There are more players and they are densely packed. No Vanilla support required => ShreddedPaper
