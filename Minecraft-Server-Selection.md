@@ -26,6 +26,11 @@ Recommended CPU hardware specifications:
 <h2 align=center>About the choice of operating system</h2>
 <b>Warning: You should not blindly pursue an operating system you are not familiar with without knowing it completely, as it may cause you a lot of trouble, and you must always be prepared to search for answers in search engines and communities.</b>
 
+<h2 align=center>My server started lagging!!!</h2>
+First, you need to understand that there are many factors that can cause server lag in Minecraft, such as a low-performance CPU, redstone devices, some bugs, or a very old loop that Mojang has not modified for many years.
+
+When these problems occur, you should start troubleshooting them one by one, such as using Spark or other tools, instead of blindly shouting in issues or communities, "My server suddenly slows down, help!"
+
 <h2 align=center>Plugin Compatibility</h2>
 First of all, Vanilla has nothing. I strongly do not recommend you to use those mods or servers that mix Fabric/Forge and Bukkit, or mods that claim to be able to share the Fabric ecosystem on Forge (or vice versa). They may have serious consequences.
 
