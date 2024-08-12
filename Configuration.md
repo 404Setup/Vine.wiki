@@ -36,4 +36,52 @@ unsupported-settings:
   allow-unsafe-end-portal-teleportation: true
 ```
 
+> `paper-global-world.yml`
+```yml
+chunks:
+  # This is not a good idea, don't set it to 0 unless you really need it
+  delay-chunk-unloads-by: 0s
+entities:
+  spawning:
+    # EXTREMELY DANGEROUS OPTION!!!
+    # It has been confirmed that using Fake Peace will cause very severe lag in Folia and LevelBukkit, untested in ShreddedPaper and Vine.
+    count-all-mobs-for-spawning: true
+unsupported-settings:
+  fix-invulnerable-end-crystal-exploit: false
+```
+
+> `purpur.yml`
+```yml
+world-settings:
+  default:
+    settings:
+      entity:
+        shared-random: true
+    mobs:
+      villager:
+        allow-trading: true
+        lobotomize:
+          enabled: true
+          check-interval: 100
+          wait-until-trade-locked: true
+    gameplay-mechanics:
+      player:
+        allow-void-trading: true
+```
+
+> `pufferfish.yml`
+```yml
+dab:
+  enabled: false
+```
+
+> `spigot.yml`
+```yml
+world-settings:
+  default:
+    entity-activation-range:
+      misc: 0
+    max-tnt-per-tick: 1000
+```
+
 ## Optimization
