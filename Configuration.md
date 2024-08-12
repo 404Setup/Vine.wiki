@@ -6,6 +6,10 @@
 > `vine.yml`
 ```yaml
 feature:
+  # It is not recommended to enable this option, 
+  # as paper's hopper is highly optimized and this 
+  # option will undo some of the optimizations while 
+  # restoring the vanilla behavior.
   vanilla-hopper: true
   zero-tick-plants: true
   dont-save-entity:
@@ -38,6 +42,10 @@ unsupported-settings:
 
 > `paper-global-world.yml`
 ```yml
+misc:
+  # Do not modify this unless you know what you are doing! It may break some redstone logic and make your players complain.
+  # See https://docs.papermc.io/paper/reference/world-configuration#misc_redstone_implementation
+  redstone-implementation: VANILLA
 chunks:
   # This is not a good idea, don't set it to 0 unless you really need it
   delay-chunk-unloads-by: 0s
