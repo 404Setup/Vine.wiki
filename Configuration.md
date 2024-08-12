@@ -93,3 +93,50 @@ world-settings:
 ```
 
 ## Optimization
+> `vine.yml`
+```yml
+feature:
+  vanilla-hopper: false
+  flatten-triangular-distribution: true
+  disable-spark: true
+  zero-tick-plants: false
+  dont-save-entity:
+    primed-tnt: true
+    falling-block: true
+fix:
+  nether-portal: false
+  incorrect-bounce-logic: true
+  explosion-breaks-item-frame-in-water: true
+  anvil-drop:
+    enabled: true
+optimize:
+  mob-re-pathfinding: true
+  noise-generation: true
+  minecart:
+    enabled: true
+    skipTickCount: 30
+  zombie-search-and-destroy-turtle-egg:
+    enabled: true
+    percent-chance: 40
+```
+
+> `pufferfish.yml`
+```yml
+enable-suffocation-optimization: true
+enable-async-mob-spawning: true
+inactive-goal-selector-throttle: true
+projectile:
+  max-loads-per-tick: 10
+  max-loads-per-projectile: 10
+tps-catchup: true
+enable-books: true
+dab:
+  enabled: true
+  start-distance: 12
+  max-tick-freq: 20
+  activation-dist-mod: 8
+  blacklisted-entities: []
+misc:
+  disable-method-profiler: true
+allow-end-crystal-respawn: true
+```
